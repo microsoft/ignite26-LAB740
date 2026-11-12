@@ -2,7 +2,7 @@
 
 ## Skip Skills for this workshop
 
-Skip the **Skills** section for this workshop. Skills provide additional functionality you can explore later; you do not need to configure them to complete the lab.
+Skip the **Agents & Skills** section for this workshop. Skills provide additional functionality you can explore later; you do not need to configure them to complete the lab.
 
 ## Add your Human Persona
 

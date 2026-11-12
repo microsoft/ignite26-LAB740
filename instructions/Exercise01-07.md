@@ -8,13 +8,9 @@
 
    ![Agent created confirmation with the close button highlighted.](../instructions/media/close_success_window.jpg)
 
-1. [ ] Select **Agents** in the left navigation, then **More agents** to view all available agents.
+1. [ ] Select **Agents** in the left navigation, open the three-dot menu next to **Atlas**, and then select **Pin**.
 
-   ![More agents tab.](../instructions/media/more_agents.png)
-
-1. [ ] In **Agents**, find Atlas, select its three-dot menu, and then select **Pin**.
-
-   ![Atlas in the Agents list with the Pin option highlighted.](../instructions/media/pin_agent.jpg)
+   ![Microsoft 365 Copilot with Agents, the three-dot menu for Atlas, and Pin highlighted in sequence.](../instructions/media/pin_agent.png)
 
 1. [ ] Confirm Atlas appears in the pinned list in the left navigation.
 

@@ -1,12 +1,12 @@
 # Step 2: Open Agent Builder
 
-1. [ ] In Microsoft 365 Copilot, select **Agents** from the left navigation.
+1. [ ] In Microsoft 365 Copilot, select **Plugins** from the left navigation.
 
-   ![Microsoft 365 Copilot with Agents highlighted in the left navigation.](../instructions/media/select_agents.png)
+   ![Microsoft 365 Copilot with Plugins highlighted in the left navigation.](../instructions/media/select_plugins.png)
 
-1. [ ] Select **Create agent** or **New agent**.
+1. [ ] On the **Plugins** page, select **Chat**, and then select **New agent**.
 
-   ![Microsoft 365 Copilot with Agents and Create agent highlighted.](../instructions/media/create_agent.jpg)
+   ![Plugins page with Chat and New agent highlighted in sequence.](../instructions/media/new_agent.png)
 
 1. [ ] If Agent Builder opens with a prompt asking what you want to build, select **Skip** to configure the agent yourself.
 

@@ -2,7 +2,7 @@
 
 Edit your agent at any time
 
-1. [ ] Find *Atlas** under the pinned list in the left navigation, select its three-dot menu, and then select **Edit**.
+1. [ ] Find **Atlas** under the pinned list in the left navigation, select its three-dot menu, and then select **Edit**.
 
     ![Atlas listed in the pinned agents.](../instructions/media/pinned.jpg)
 
